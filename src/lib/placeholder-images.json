@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "map-dashboard",
+      "description": "A placeholder map for the dashboard showing tourist locations and alerts.",
+      "imageUrl": "https://picsum.photos/seed/suraksha-map/1200/800",
+      "imageHint": "city map"
+    }
+  ]
 }
