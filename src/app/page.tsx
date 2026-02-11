@@ -216,7 +216,7 @@ export default function Dashboard() {
           </div>
           <LanguageSwitcher />
           <Button variant="outline" size="icon" asChild>
-            <Link href="https://github.com/your-org/your-repo" target="_blank">
+            <Link href="https://github.com/ujjwalsharma52?tab=repositories" target="_blank">
               <Github className="h-5 w-5" />
               <span className="sr-only">GitHub</span>
             </Link>
