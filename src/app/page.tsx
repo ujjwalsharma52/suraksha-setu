@@ -17,6 +17,7 @@ import {
   Users2,
   Activity,
   ArrowUpRight,
+  Github,
 } from 'lucide-react';
 
 import { Badge } from '@/components/ui/badge';
@@ -214,6 +215,12 @@ export default function Dashboard() {
             </form>
           </div>
           <LanguageSwitcher />
+          <Button variant="outline" size="icon" asChild>
+            <Link href="https://github.com" target="_blank">
+              <Github className="h-5 w-5" />
+              <span className="sr-only">GitHub</span>
+            </Link>
+          </Button>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="secondary" size="icon" className="rounded-full">
